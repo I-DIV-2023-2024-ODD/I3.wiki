@@ -1,1 +1,11 @@
-##MODEL CALCULATION
+# MODEL CALCULATION
+TORQUE
+M=1.5Kg
+r=8cm
+HORIZONTAL
+F=μmg
+=1X1.5
+=1.5N
+T=FXr            T=12X1.5=18Kgcm
+=1.5X8
+=12kgcm
