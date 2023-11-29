@@ -29,6 +29,8 @@ By comparing the torque to the rpm motor chart , we get <br>
 |---------|--------|-------|-------------|
 |Arduino Mega 2560|1|400mA|400mA x 1.2=0.4A|
 |100 RPM DC MOTOR|3|500mA|500 x 1.2x3=1.8A|
+
+
 Total current = 0.4+1.8 = 2.2A<br>
 Total Current = 2.2A<br>
 Therefore ,<br>
