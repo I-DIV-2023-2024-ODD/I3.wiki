@@ -1,46 +1,30 @@
 # MOTOR SIZING 
-### TORQUE:-<br>
-M=1.5Kg<br>
-r=8cm<br>
-### HORIZONTAL<br>
-F=μmg
-=1X1.5
-=1.5N<br>
-T=FXr          
-=1.5X8<br>
-=12kgcm<br>
-### Safety factor= T=12X1.5=18Kgcm<br>
-## TOTAL VOLUME OF MODEL
+### i) To Calculate Torque:-<br>
+As we know that, Torque(T)= F x r <br>
+We need to find the Force(F)<br>
+W.K.T, <br>
+F= μ x m <br>
+But , <br>
+Total Mass(m)= m1+m2+m3+m4 <br>(m1,m2,m3,m4 are the masses of individual components )<br>
+m1=0.018 kg <br>
+m2=0.6 kg <br>
+m3=0.215 kg<br>
+m4=0.3 kg<br><br>
+Therefore, <br>
+F= μ x m<br>
+F= 0.7 X [0.018+0.6+0.215+0.3]<br>
+F= 0.7 x 0.566<br>
+F=0.396 N/m<br><br>
+As, <br>
+T= F x r<br>
+T= 0.396 x 4 <br>
+T=1.584 kg/cm <br>
+By multiplying   the safety factor value  to obtained  torque= 1.5 <br>
+Total Torque= 1.584 x 1.5<br>
+## T=2.34 kg/cm<br><br>
+By comparing the torque to the rpm motor chart , we get <br>
+## Motor used should be ≈ 100 RPM Motor <br><br>
+# POWER ADAPTION CALCULATIONS<br>
 
-HORIZONTAL <br>
-F=μma<br>
-m=m1+m2+m3+m4<br>
-0.018+0.6+0.3+m3<br>
-m3=ρV<br>
 
-v=v1+v2+v3<br>
-v1=volume of top plate <br>
-v2=side platex2<br>
-v3=FRONT PLATE+BACK PLATE <br>
-ρ=density of mild steel(7.88gm/cm^3)<br>
-v1=5x4x0.15x2<br>
-v1=6 <br>
 
-v2=10.5x11x0.15<br>
-v2=17.32<br>
-
-v3=4.3x6.5x0.15<br>
-v3=4.19<br>
-TOTAL VOLUME=v1+v2+v3
-            =6+17.32+4.19
-            =27.49<br>
-
-m3=ρxV<br>
- =7.85X27.49
- =0.215
-
-F=μM<br>
-=(M1+M2+M3+M4)μ
-(0.018+0.6+0.215
-0.3)0.7
-=75.95<br>
