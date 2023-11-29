@@ -25,6 +25,16 @@ Total Torque= 1.584 x 1.5<br>
 By comparing the torque to the rpm motor chart , we get <br>
 ## Motor used should be ≈ 100 RPM Motor <br><br>
 # POWER ADAPTION CALCULATIONS<br>
-
+|Component|Quantity|Current|Total Current|
+|---------|--------|-------|-------------|
+|Arduino Mega 2560|1|400mA|400mA x 1.2=0.4A|
+|100 RPM DC MOTOR|3|500mA|500 x 1.2x3=1.8A|
+Total current = 0.4+1.8 = 2.2A<br>
+Total Current = 2.2A<br>
+Therefore ,<br>
+Power (P) = V x I<br>
+=12V x 2.2 <br>
+= 13.44W<br>
+## As power is 13.44 we use 12V,2A 2 adapters
 
 
