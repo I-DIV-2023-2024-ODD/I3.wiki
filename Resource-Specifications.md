@@ -23,7 +23,7 @@ By multiplying   the safety factor value  to obtained  torque= 1.5 <br>
 Total Torque= 1.584 x 1.5<br>
 ## T=2.34 kg/cm<br><br>
 By comparing the torque to the rpm motor chart , we get <br>
-## Motor used should be ≈ 100 RPM Motor <br><br>
+## Motor used should be ≈ 60-100 RPM Motor <br><br>
 # POWER ADAPTION CALCULATIONS<br>
 |Component|Quantity|Current|Total Current|
 |---------|--------|-------|-------------|
